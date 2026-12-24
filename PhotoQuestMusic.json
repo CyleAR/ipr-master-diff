@@ -819,6 +819,45 @@
     "unlockConditionId": "cd-time-music-mv-free-26-1030"
   },
   {
+    "id": "music-mv-027",
+    "assetId": "hsm-019",
+    "name": "星降る軌跡",
+    "description": "星降る軌跡",
+    "order": 1,
+    "lyricist": "PA-NON",
+    "composer": "やしきん",
+    "arranger": "やしきん",
+    "singer": "星見プロダクション",
+    "viewConditionId": "cd-time-music-hsm-019-26-1224-close-shoot",
+    "unlockConditionId": "cd-tutorial-finish-photo-create-shooting"
+  },
+  {
+    "id": "music-mv-028",
+    "assetId": "moon-012",
+    "name": "Let’s shoot for the stars!",
+    "description": "Let’s shoot for the stars!",
+    "order": 2,
+    "lyricist": "利根川貴之",
+    "composer": "利根川貴之、坂和也",
+    "arranger": "坂和也 & Wicky.Recordings",
+    "singer": "月のテンペスト",
+    "viewConditionId": "cd-time-music-hsm-019-26-1224-close-shoot",
+    "unlockConditionId": "cd-tutorial-finish-photo-create-shooting"
+  },
+  {
+    "id": "music-mv-029",
+    "assetId": "sun-010",
+    "name": "出会えた奇跡が",
+    "description": "出会えた奇跡が",
+    "order": 3,
+    "lyricist": "藤村鼓乃美、北川勝利",
+    "composer": "北川勝利",
+    "arranger": "北川勝利",
+    "singer": "サニーピース",
+    "viewConditionId": "cd-time-music-hsm-019-26-1224-close-shoot",
+    "unlockConditionId": "cd-tutorial-finish-photo-create-shooting"
+  },
+  {
     "id": "music-sun-001",
     "assetId": "sun-001",
     "name": "SUNNY PEACE HARMONY",

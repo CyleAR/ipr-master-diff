@@ -90,6 +90,11 @@
     "showcaseMusicFilterId": "showcase-music-filter-group-hsm"
   },
   {
+    "musicId": "music-hsm-019",
+    "order": 1,
+    "showcaseMusicFilterId": "showcase-music-filter-group-hsm"
+  },
+  {
     "musicId": "music-liz-001",
     "order": 14001,
     "showcaseMusicFilterId": "showcase-music-filter-group-liz"
@@ -205,6 +210,11 @@
     "showcaseMusicFilterId": "showcase-music-filter-group-moon"
   },
   {
+    "musicId": "music-moon-012",
+    "order": 2,
+    "showcaseMusicFilterId": "showcase-music-filter-group-moon"
+  },
+  {
     "musicId": "music-mv-004",
     "order": 16003,
     "showcaseMusicFilterId": "showcase-music-filter-group-mna"
@@ -257,6 +267,11 @@
   {
     "musicId": "music-sun-008",
     "order": 12108,
+    "showcaseMusicFilterId": "showcase-music-filter-group-sun"
+  },
+  {
+    "musicId": "music-sun-010",
+    "order": 3,
     "showcaseMusicFilterId": "showcase-music-filter-group-sun"
   },
   {
