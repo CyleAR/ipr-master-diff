@@ -7620,6 +7620,17 @@
     ]
   },
   {
+    "id": "cd-birthday_mna-26-1009-close",
+    "settings": [
+      {
+        "term": {
+          "nowAfter": "1570546800000",
+          "nowBefore": "1570633199000"
+        }
+      }
+    ]
+  },
+  {
     "id": "cd-birthday_ngs-0803",
     "settings": [
       {

@@ -6651,8 +6651,8 @@
         "episode": 6,
         "assetId": "hbd_2026",
         "storyId": "st-birthday-branch-mna-26-1009",
-        "viewConditionId": "cd-ex-story-part-birthday-mna-26-1009-open",
-        "unlockConditionId": "cd-ex-story-part-birthday-mna-26-1009-open",
+        "viewConditionId": "cd-birthday_mna-26-1009-close",
+        "unlockConditionId": "cd-birthday_mna-26-1009-close",
         "afterReadAssetId": "",
         "isSecret": false,
         "isPrologue": false
